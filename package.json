@@ -1,0 +1,47 @@
+{
+  "name": "equipment-calibration-monitor",
+  "version": "1.0.0",
+  "description": "医疗设备检定状态边缘监控 CLI 工具",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "eq-cal-monitor": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": [
+    "medical-equipment",
+    "calibration",
+    "hospital",
+    "cli",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "src/",
+    "data/sample-equipment.csv",
+    "data/sample-calibration-history.csv",
+    "__tests__/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "csv-parse": "^5.5.3",
+    "js-yaml": "^4.1.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.11.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.3.3"
+  }
+}
